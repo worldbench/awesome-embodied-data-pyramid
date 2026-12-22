@@ -729,7 +729,7 @@ Representative VLA and WAM methods by release time, model type, institution, and
 Data sources: ![Real][data-real] = real-robot data; ![UMI][data-umi] = UMI data; ![Ego][data-ego] = egocentric data; ![Sim][data-sim] = simulation data; ![General][data-general] = general data.
 
 <details open id="table-embodied-foundation-models-vla-wam">
-<summary>Table: Representative VLA and WAM methods (74 entries)</summary>
+<summary>Table: Representative VLA and WAM methods (76 entries)</summary>
 
 | Time | Method | Institution | Project | Model | Data |
 |------|--------|-------------|:-------:|-------|------|
@@ -807,6 +807,8 @@ Data sources: ![Real][data-real] = real-robot data; ![UMI][data-umi] = UMI data;
 | 2026.7 | GigaWorld-Policy-0.5 | GigaAI | [![Website](https://img.shields.io/badge/Website-0A7DBD)](https://open-gigaai.github.io/giga-world-policy/) | WAM | ![Real][data-real] |
 | 2026.7 | Xiaomi-Robotics-1 | Xiaomi | [![Website](https://img.shields.io/badge/Website-0A7DBD)](https://robotics.xiaomi.com/xiaomi-robotics-1.html) | VLA | ![Real][data-real] ![UMI][data-umi] ![General][data-general] |
 | 2026.7 | Xiaomi-Robotics-U0 | Xiaomi Robotics | [![Website](https://img.shields.io/badge/Website-0A7DBD)](https://robotics.xiaomi.com/xiaomi-robotics-u0.html) | WAM | ![Real][data-real] ![Ego][data-ego] ![Sim][data-sim] ![General][data-general] |
+| 2026.12 | [JEV-WAM](https://arxiv.org/abs/2612.09104) | University of Macau, BYBOT Robotics et al. | [![Website](https://img.shields.io/badge/Website-0A7DBD)](https://primorlee.github.io/JEV-WAM/) [GitHub](https://github.com/primorLee/JEV-WAM) | WAM | ![Real][data-real] ![Ego][data-ego] |
+| 2026.12 | [I-WAM](https://arxiv.org/abs/2612.21000) | University of Macau, HKU et al. | [![Website](https://img.shields.io/badge/Website-0A7DBD)](https://primorlee.github.io/I-WAM/) [GitHub](https://github.com/primorLee/I-WAM) | WAM | ![Real][data-real] ![Ego][data-ego] |
 
 </details>
 
