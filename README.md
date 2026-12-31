@@ -431,6 +431,7 @@ The processed inventory contains **1,721 repositories, 972,324 episodes and appr
 
 | Year | Resource / Acronym | Reference | Publication / Type | Project | Official Code |
 |------|---------|-------|-------|---------|-------------|
+| 2026 | BotsTest AI Lab | [BotsTest AI Lab: Browser Robotics Simulation Workbench (MuJoCo 4.2.0 WASM & Rapier3D, 74 Menagerie Robots)](https://ai.botstest.com/) | Web Workbench (free online) | [![link](https://img.shields.io/badge/Website-0A7DBD)](https://ai.botstest.com/) |  |
 | 2026 | Alloy | [Alloy: A Multi-Material Physics Engine for Robot Learning](https://arxiv.org/abs/2611.16312) | arXiv | [![link](https://img.shields.io/badge/Website-0A7DBD)](https://alloy.argonrobotics.ai) | [![GitHub](https://img.shields.io/badge/GitHub-5A5A5A?logo=github&logoColor=white)](https://github.com/argonrobotics-ai/alloy) |
 | 2026 | Elastra | [Elastra: A Simulation Framework for Elastic Bodies](https://arxiv.org/abs/2611.15112) | CoRL 2026 Contact-Rich Loco-Manipulation Workshop / arXiv |  | [![GitHub](https://img.shields.io/badge/GitHub-5A5A5A?logo=github&logoColor=white)](https://github.com/WhymustIhaveaname/elastra) |
 | 2026 | Genie Sim 3.0 | [Genie Sim 3.0: A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot](https://arxiv.org/abs/2601.02078) | arXiv |  | [![GitHub](https://img.shields.io/badge/GitHub-5A5A5A?logo=github&logoColor=white)](https://github.com/AgibotTech/genie_sim) |
